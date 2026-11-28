@@ -1,2 +1,14 @@
-# brainy-releases
-Brainy installers and automatic updates
+# ברייני (Brainy)
+
+דמות תלת־ממד שחיה על שולחן העבודה: קיצורים לאפליקציות, צ'אט, תזכורות לפגישות, בריף יומי ופעולות על טקסט מועתק.
+
+## התקנה
+
+מורידים את `Brainy-Setup-X.Y.Z.exe` מהגרסה האחרונה בדף [Releases](https://github.com/liarzim/brainy-releases/releases/latest) ומריצים.
+Windows עלול להציג אזהרה כחולה ("Windows protected your PC") כי הקובץ לא חתום: לוחצים "More info" ואז "Run anyway".
+
+## עדכונים
+
+אחרי ההתקנה הראשונה ברייני בודק בעצמו בכל הפעלה אם יש גרסה חדשה, מוריד אותה ברקע ומתקין רק אחרי אישור.
+
+כל ההגדרות והמפתחות נשמרים רק במחשב של כל משתמש.
